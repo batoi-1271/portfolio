@@ -1,7 +1,7 @@
 // ================== TYPING animation =======================
 
 var typed = new Typed(".typing", {
-    strings: ["", "Quality Energy", "Quality Mangager"],
+    strings: ["", "Quality Engineer", "Quality Mangager"],
     typeSpeed: 200,
     BackSpeed: 60,
     loop: true
